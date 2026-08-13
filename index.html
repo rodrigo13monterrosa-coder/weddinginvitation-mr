@@ -13,7 +13,7 @@ body{margin:0;background:#f5f0e8;min-height:100vh;overflow-x:hidden;padding:16px
 body::before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(0,0,0,0.018) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,0.018) 1px,transparent 1px);background-size:16px 16px;mask-image:linear-gradient(180deg, rgba(0,0,0,.8), rgba(0,0,0,.25));}
 #intro-screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:1200;background:linear-gradient(180deg, rgba(47,62,46,0.72), rgba(47,62,46,0.84)), url('V.jpeg') center/cover no-repeat;transition:opacity 1000ms ease, visibility 1000ms ease;cursor:pointer;touch-action:manipulation;}
 #intro-screen.is-hidden{opacity:0;visibility:hidden;pointer-events:none;}
-#intro-screen .intro-monogram{width:min(28vw, 180px);height:auto;display:block;transition:transform 240ms cubic-bezier(.22,1,.36,1), filter 240ms ease, opacity 240ms ease;filter:drop-shadow(0 8px 14px rgba(0,0,0,0.22));will-change:transform,filter;}
+#intro-screen .intro-monogram{width:min(35vw, 210px);height:auto;display:block;transition:transform 240ms cubic-bezier(.22,1,.36,1), filter 240ms ease, opacity 240ms ease;filter:drop-shadow(0 8px 14px rgba(0,0,0,0.22));will-change:transform,filter;}
 #intro-screen:hover .intro-monogram{transform:translateY(-4px) scale(1.03);filter:drop-shadow(0 14px 20px rgba(0,0,0,0.3)) brightness(1.02);}
 #intro-screen .intro-monogram:active{transform:translateY(2px) scale(0.97);filter:drop-shadow(0 5px 12px rgba(0,0,0,0.2));}
 #invitation-content{opacity:0;visibility:hidden;transition:opacity 900ms ease, transform 900ms ease, visibility 900ms ease;transform:translateY(18px);background:#F5F0E8;font-family:'Lato',sans-serif;width:100%;max-width:420px;margin:0 auto;color:#3a2e22;border-radius:26px;box-shadow:0 28px 70px rgba(0,0,0,0.1);overflow:hidden;position:relative;}
@@ -24,7 +24,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.22;b
 .inv{background:#F5F0E8;font-family:'Lato',sans-serif;width:100%;max-width:420px;margin:0 auto;color:#3a2e22;border-radius:26px;box-shadow:0 28px 70px rgba(0,0,0,0.1);overflow:hidden;position:relative;}
 .block-olive{background:#2f3e2e;color:#F5F0E8;}
 .block-terra{background:#bfa482;color:#F5F0E8;}
-.block-burn{background:linear-gradient(180deg, #6f806e 0%, #2f3e2e 100%);color:#F5F0E8;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,0.14), 0 16px 36px rgba(47,62,46,0.12);}
+.block-burn{background:linear-gradient(180deg, #2f3e2e 0%, #2f3e2e 100%);color:#F5F0E8;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,0.14), 0 16px 36px rgba(47,62,46,0.12);}
 .block-burn::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at top left, rgba(255,255,255,0.18), transparent 40%), radial-gradient(circle at bottom right, rgba(255,255,255,0.08), transparent 38%), linear-gradient(135deg, rgba(255,255,255,0.05), rgba(0,0,0,0.08));opacity:0.9;pointer-events:none;}
 .block-burn::after{content:'';position:absolute;left:-10%;right:-10%;bottom:-48%;height:180px;background:radial-gradient(ellipse at center, rgba(245,240,232,0.14), transparent 72%);filter:blur(10px);pointer-events:none;}
 .block-cream{background:#F5F0E8;}
@@ -78,7 +78,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.22;b
 </head>
 <body style="margin:0;background:#f5f0e8;">
 <div id="intro-screen" role="button" tabindex="0" aria-label="Abrir invitación">
-  <img class="intro-monogram" src="Mono3.png" alt="Monograma blanco" />
+  <img class="intro-monogram" src="Mono2.png" alt="Monograma blanco" />
 </div>
 <div id="invitation-content" class="inv">
 
@@ -111,7 +111,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.22;b
   <!-- CARTA -->
   <div class="block-cream sec">
     <p class="serif" style="font-style:italic;font-size:15px;color:#6b5540;margin-bottom:1rem;line-height:1.8;">Queridos amigos y familia,</p>
-    <p class="serif" style="font-size:14px;color:#6b5540;line-height:1.9;margin-bottom:1.5rem;">Con el corazón lleno de amor y gratitud queremos compartir junto a ustedes uno de los días más especiales de nuestras vidas. Cada uno de ustedes forma parte importante de nuestra historia y saber que estarán presentes hace que de este momento aún más significativo.</p>
+    <p class="serif" style="font-size:14px;color:#6b5540;line-height:1.9;margin-bottom:1.5rem;">Con el corazón lleno de amor y gratitud queremos compartir junto a ustedes uno de los días más especiales de nuestras vidas. Cada uno de ustedes forma parte importante de nuestra historia y saber que estarán presentes hace de este momento aún más especial.</p>
     <div style="text-align:right;">
       <p class="serif" style="font-style:italic;font-size:13px;color:#9e8570;line-height:1.8;">Con todo nuestro amor,</p>
       <p class="script" style="font-size:24px;color:#655340;line-height:1.2;margin-top:0.5rem;">Meli y Rodri</p>
@@ -140,8 +140,8 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.22;b
       </div>
       <div>
         <p class="serif" style="font-size:18px;font-weight:500;color:#F5F0E8;margin-bottom:5px;">Hotel Hilton San Salvador</p>
-        <p style="font-size:13px;color:rgba(245,240,232,0.85);line-height:1.7;font-family:'Lato',sans-serif;">89 Av Norte y 11 Calle Poniente<br>Colonia Escalón, San Salvador, El Salvador</p>
-        <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x8f6330c0baab298b:0x2ab6f046a1a6890e" target="_blank" style="display:inline-flex;align-items:center;gap:5px;margin-top:10px;font-size:11px;color:rgba(245,240,232,0.88);text-decoration:none;letter-spacing:0.1em;text-transform:uppercase;font-family:'Lato',sans-serif;">Ver en Google Maps</a>
+        <p style="font-size:13px;color:rgba(245,240,232,0.85);line-height:1.7;font-family:'Lato',sans-serif;">89 Av Norte y 11 Calle Poniente, Colonia Escalon<br> Salón Jade</p>
+        
       </div>
     </div>
   </div>
@@ -209,7 +209,7 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.22;b
       <!-- 10:00 izquierda — plato y cubiertos -->
       <div style="display:flex;align-items:center;margin-bottom:2.25rem;">
         <div style="flex:1;text-align:right;padding-right:16px;">
-          <p style="font-size:10px;color:#6B6B3A;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:3px;font-family:'Lato',sans-serif;">10:00 am</p>
+          <p style="font-size:10px;color:#6B6B3A;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:3px;font-family:'Lato',sans-serif;">9:30 am</p>
           <p class="serif" style="font-size:16px;color:#3a2e22;">Desayuno</p>
         </div>
         <div class="iti-icon">
@@ -334,43 +334,43 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.22;b
   <!-- REGALO -->
   <div class="block-cream sec-sm reveal slide-up" style="text-align:center;" data-duration="900">
     <div style="margin-bottom:1rem;display:flex;justify-content:center;">
-      <svg width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-
-  <!-- Sobre -->
-  <rect x="8" y="13" width="32" height="22" rx="2"
-        stroke="#B7B7AE"
-        stroke-width="1.2"/>
-
-  <!-- Solapa -->
-  <path d="M8 15L24 27L40 15"
-        stroke="#B7B7AE"
-        stroke-width="1.2"
-        stroke-linecap="round"
-        stroke-linejoin="round"/>
-
-  <!-- Pliegues -->
-  <path d="M8 35L20 24"
-        stroke="#B7B7AE"
-        stroke-width="1.2"
-        stroke-linecap="round"/>
-
-  <path d="M40 35L28 24"
-        stroke="#B7B7AE"
-        stroke-width="1.2"
-        stroke-linecap="round"/>
-
-</svg>
+      <svg width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Regalo">
+        <g stroke="#5F765F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="8" y="15" width="32" height="20" rx="2.2"/>
+          <path d="M8 17L24 27L40 17"/>
+          <path d="M8 35L20 24"/>
+          <path d="M40 35L28 24"/>
+          <path d="M24 19.5C22.2 17 18.8 17.6 18.1 20.8C17.2 24.6 24 29.1 24 29.1C24 29.1 30.8 24.6 29.9 20.8C29.2 17.6 25.8 17 24 19.5Z" fill="#5F765F" stroke="none"/>
+        </g>
+      </svg>
     </div>
-    <p class="serif" style="font-size:16px;color:#3a2e22;line-height:1.9;max-width:320px;margin:0 auto 1rem;">¡Tu presencia es el mejor regalo!<br>Pero si quieres tener un detalle con nosotros, estaremos muy agradecidos.</p>
-    <div style="width:min(68%, 260px);margin:0 auto;padding:0.9rem 1rem;border:1px solid rgba(107,107,58,0.45);background:rgba(255,255,255,0.16);text-align:center;">
-      <p class="serif" style="font-size:16px;color:#3a2e22;line-height:1.4;margin:0;">Cuenta BAC xxxxxx</p>
+   <p class="serif" style="
+    font-size:16px;
+    color:#3a2e22;
+    line-height:1.55;
+    max-width:320px;
+    margin:0 auto 1rem;
+    text-align:justify;
+    text-align-last:center;
+">
+    ¡Tu presencia es el mejor regalo!<br>
+    Pero si quieres tener un detalle adicional con nosotros, te dejamos como puedes hacerlo.
+</p>
+
+<div style="width:min(68%, 280px);margin:0 auto;text-align:center;">
+      <p class="serif" style="font-size:15px;color:#4a3b2e;font-weight:600;line-height:1.4;margin:0 0 0.25rem;">Transferencia bancaria</p>
+      <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0;">Melissa Fernanda Flores Castro</p>
+      <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0 0 0.75rem;">Banco América Central: 114905235</p>
+
+      <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0;">Rodrigo André Monterrosa Dominguez</p>
+      <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0;">Banco Agricola: 114905235</p>
     </div>
   </div>
 
   <!-- RSVP -->
   <div class="block-rsvp sec reveal fade-in" data-duration="1000">
     <p class="label-up" style="color:#6b5540;text-align:center;margin-bottom:0.5rem;opacity:18;">¿Nos acompañas?</p>
-    <p class="serif" style="font-size:13px;color:#9e8570;text-align:center;margin-bottom:1.5rem;letter-spacing:0.04em;">Agradecemos tu confirmación antes del 30 de noviembre</p>
+    <p class="serif" style="font-size:13px;color:#967f6c;text-align:center;margin-bottom:1.5rem;letter-spacing:0.04em;">Agradecemos tu confirmación antes del 30 de noviembre</p>
     <div style="display:flex;flex-direction:column;gap:10px;">
       <input class="form-field" type="text" id="rn" placeholder="Nombre completo" autocomplete="name"/>
       <input class="form-field" type="email" id="re" placeholder="Email" autocomplete="email"/>
