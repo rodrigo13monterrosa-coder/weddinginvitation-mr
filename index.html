@@ -344,46 +344,57 @@ body::before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.22;b
         </g>
       </svg>
     </div>
-   <p class="serif" style="
-    font-size:16px;
-    color:#3a2e22;
-    line-height:1.55;
-    max-width:320px;
-    margin:0 auto 1rem;
-    text-align:justify;
-    text-align-last:center;
-">
-    ¡Tu presencia es el mejor regalo!<br>
-    Pero si quieres tener un detalle adicional con nosotros, te dejamos como puedes hacerlo.
-</p>
+  <div style="max-width:320px;margin:0 auto 1rem;text-align:center;">
+    <p class="serif" style="
+        font-size:16px;
+        color:#3a2e22;
+        line-height:1.4;
+        margin:0 0 10px;
+    ">
+        ¡Tu presencia es el mejor regalo!
+    </p>
 
-<div style="width:min(68%, 280px);margin:0 auto;text-align:center;">
-      <p class="serif" style="font-size:15px;color:#4a3b2e;font-weight:600;line-height:1.4;margin:0 0 0.25rem;">Transferencia bancaria</p>
-      <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0;">Melissa Fernanda Flores Castro</p>
-      <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0 0 0.75rem;">Banco América Central: 114905235</p>
+    <p class="serif" style="
+        font-size:16px;
+        color:#3a2e22;
+        line-height:1.55;
+        margin:0 auto;
+    ">
+        Pero si quieres tener un detalle adicional con nosotros, 
+        te dejamos como puedes hacerlo.
+    </p>
 
-      <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0;">Rodrigo André Monterrosa Dominguez</p>
-      <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0;">Banco Agricola: 114905235</p>
+</div>
+
+<div style="width:min(78%, 320px);margin:0 auto;">
+      <div style="padding:1rem 0.9rem;border:1px solid rgba(107,107,58,0.28);background:linear-gradient(180deg, rgba(255,255,255,0.18), rgba(107,107,58,0.03));border-radius:14px;box-shadow:0 10px 22px rgba(58,46,34,0.05), inset 0 1px 0 rgba(255,255,255,0.4);">
+        <p class="serif" style="font-size:15px;color:#4a3b2e;font-weight:600;letter-spacing:0.02em;line-height:1.4;margin:0 0 0.5rem;text-align:center;">Transferencia bancaria</p>
+        <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0;text-align:center;">Melissa Fernanda Flores Castro</p>
+        <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0 0 0.7rem;text-align:center;">Banco América Central: 114905235</p>
+
+        <div style="height:1px;background:linear-gradient(90deg, transparent, rgba(107,107,58,0.28), transparent);margin:0.1rem 0 0.7rem;"></div>
+
+        <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0;text-align:center;">Rodrigo André Monterrosa Dominguez</p>
+        <p class="serif" style="font-size:15px;color:#3a2e22;line-height:1.5;margin:0;text-align:center;">Banco Agricola: 114905235</p>
+      </div>
     </div>
   </div>
 
   <!-- RSVP -->
-  <div class="block-rsvp sec reveal fade-in" data-duration="1000">
-    <p class="label-up" style="color:#6b5540;text-align:center;margin-bottom:0.5rem;opacity:18;">¿Nos acompañas?</p>
-    <p class="serif" style="font-size:13px;color:#967f6c;text-align:center;margin-bottom:1.5rem;letter-spacing:0.04em;">Agradecemos tu confirmación antes del 30 de noviembre</p>
+  <div class="block-rsvp sec reveal fade-in" data-duration="1000" style="padding-top:2rem;padding-bottom:2rem;">
+    <p class="label-up" style="color:#6b5540;text-align:center;margin-bottom:0.5rem;opacity:18;font-size:10px;letter-spacing:0.2em;">¿Nos acompañas?</p>
+    <p class="serif" style="font-size:13px;color:#967f6c;text-align:center;margin:0 auto 1.5rem;letter-spacing:0.04em;line-height:1.5;max-width:290px;">Agradecemos tu confirmación antes del 30 de noviembre</p>
     <div style="display:flex;flex-direction:column;gap:10px;">
-      <input class="form-field" type="text" id="rn" placeholder="Nombre completo" autocomplete="name"/>
-      <input class="form-field" type="email" id="re" placeholder="Email" autocomplete="email"/>
-      <div>
-        <p style="font-size:12px;color:#6b5540;margin-bottom:8px;letter-spacing:0.05em;font-family:'Lato',sans-serif;">¿Asistirás?</p>
-        <div style="display:flex;gap:8px;">
-          <button class="pill on" id="by" onclick="setAtt('yes')">Sí, asistiré</button>
-          <button class="pill" id="bn" onclick="setAtt('no')">No podré ir</button>
+      <input class="form-field" type="text" id="rn" placeholder="Nombre completo" autocomplete="name" style="border:1px solid rgba(107,107,58,0.28);background:#f9f4ee;border-radius:10px;padding:11px 14px;height:42px;box-shadow:none;"/>
+      <input class="form-field" type="email" id="re" placeholder="Email" autocomplete="email" style="border:1px solid rgba(107,107,58,0.28);background:#f9f4ee;border-radius:10px;padding:11px 14px;height:42px;box-shadow:none;"/>
+      <div style="width:100%;">
+        <p style="font-size:12px;color:#6b5540;margin:2px 0 8px;letter-spacing:0.05em;font-family:'Lato',sans-serif;text-align:left;">¿Asistirás?</p>
+        <div style="display:flex;gap:8px;justify-content:flex-start;">
+          <button class="pill on" id="by" onclick="setAtt('yes')" style="padding:7px 16px;border-radius:999px;border:1px solid #2F3E2E;background:#2F3E2E;color:#F5F0E8;font-size:11px;letter-spacing:0.03em;line-height:1.2;">Sí, asistiré</button>
+          <button class="pill" id="bn" onclick="setAtt('no')" style="padding:7px 16px;border-radius:999px;border:1px solid rgba(47,62,46,0.8);background:transparent;color:#2F3E2E;font-size:11px;letter-spacing:0.03em;line-height:1.2;">No podré ir</button>
         </div>
-        
       </div>
-      </div>
-      <button class="rsub" id="rsub" onclick="doRsvp()">Confirmar asistencia</button>
+      <button class="rsub" id="rsub" onclick="doRsvp()" style="width:100%;padding:12px 14px;border-radius:10px;background:#2F3E2E;color:#F5F0E8;font-size:12px;letter-spacing:0.12em;line-height:1.2;margin-top:4px;">Confirmar asistencia</button>
       <div id="ok-msg"></div>
     </div>
   </div>
